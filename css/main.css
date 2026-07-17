@@ -187,7 +187,7 @@ input {
   display: flex !important;
   flex-direction: column !important;
   align-items: center !important;
-  width: 100vw;
+  width: 100%;
 }
 .question-gray {
   background-color: rgba(79, 109, 122, 0.75);
